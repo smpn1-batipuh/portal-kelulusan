@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://docs.google.com; form-action 'none'; base-uri 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Portal Kelulusan</title>
+  <meta name="description" content="Portal resmi pengumuman kelulusan dan verifikasi Surat Keterangan Lulus.">
+  <meta name="theme-color" content="#102A43">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/img/logo-default.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/ikon-192.png">
+  <link rel="preload" href="assets/fonts/pjs-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/pjs-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/base.css?v=1.0.0">
+  <link rel="stylesheet" href="assets/css/portal.css?v=1.0.0">
+</head>
+<body>
+  <a class="sr" href="#halaman">Lewati ke konten</a>
+  <header class="bilah-atas">
+    <div class="dalam">
+      <a class="merek" href="#/" aria-label="Beranda">
+        <span class="logo-kotak" id="logo"></span>
+        <span style="min-width:0">
+          <span class="nama" id="nama-sekolah">Portal Kelulusan</span>
+          <span class="sub" id="sub-sekolah">Memuat…</span>
+        </span>
+      </a>
+      <button class="tombol hantu ikon-saja tombol-menu" id="tombol-menu" aria-label="Buka menu" aria-expanded="false" aria-controls="nav-utama">
+        <svg class="ikon" aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+      <nav class="nav-utama" id="nav-utama" aria-label="Menu utama">
+        <a href="#/" data-rute="beranda">Beranda</a>
+        <a href="#/cek" data-rute="cek">Cek Kelulusan</a>
+        <a href="#/verifikasi" data-rute="verifikasi">Verifikasi Dokumen</a>
+        <a href="#/bantuan" data-rute="bantuan">Bantuan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="halaman" tabindex="-1"></main>
+
+  <footer class="kaki">
+    <div>© <span id="tahun"></span> <span id="kaki-sekolah">Portal Kelulusan</span> · Portal Kelulusan Resmi</div>
+    <div style="margin-top:6px">Data hanya ditampilkan kepada pemilik NISN, tanggal lahir, dan kode akses yang sah. · <a href="panel/">Panel Staf</a></div>
+  </footer>
+
+  <noscript><div class="layar-galat kartu">Aktifkan JavaScript pada peramban untuk membuka portal ini.</div></noscript>
+  <script src="assets/js/config.js?v=1.0.0"></script>
+  <script src="assets/js/icons.js?v=1.0.0"></script>
+  <script src="assets/js/core.js?v=1.0.0"></script>
+  <script src="assets/js/portal.js?v=1.0.0"></script>
+</body>
+</html>
